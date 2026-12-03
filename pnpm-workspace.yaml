@@ -1,0 +1,8 @@
+packages:
+  - frontend
+
+allowBuilds:
+  esbuild: true
+
+minimumReleaseAgeExclude:
+  - lucide-react@1.60.0

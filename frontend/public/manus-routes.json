@@ -1,0 +1,13 @@
+{
+  "routes": [
+    {"path":"/","title":"SignAI — Communication, understood."},
+    {"path":"/docs","title":"Documentation — SignAI"},
+    {"path":"/register","title":"Create your SignAI account"},
+    {"path":"/login","title":"Sign in to SignAI"},
+    {"path":"/app","title":"SignAI dashboard"},
+    {"path":"/recognize","title":"Recognize — SignAI"},
+    {"path":"/history","title":"History — SignAI"},
+    {"path":"/settings","title":"Settings — SignAI"},
+    {"path":"/status","title":"System status — SignAI"}
+  ]
+}

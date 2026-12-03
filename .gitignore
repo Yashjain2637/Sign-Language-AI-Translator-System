@@ -1,0 +1,45 @@
+# Dependencies and generated build output
+node_modules/
+frontend/node_modules/
+frontend/dist/
+backend/app/static/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# Local datasets, recordings, metrics and trained model artifacts
+ml/datasets/raw/
+ml/datasets/processed/
+ml/data/raw/*
+!ml/data/raw/.gitkeep
+ml/data/processed/*
+!ml/data/processed/.gitkeep
+ml/*.joblib
+ml/*.pkl
+ml/*.onnx
+ml/*.npz
+ml/artifacts/*.joblib
+ml/artifacts/*.pkl
+ml/artifacts/*.onnx
+ml/artifacts/*.json
+!ml/artifacts/.gitkeep
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+*.pcm
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,5 @@
+# Local consented data and generated artifacts are never source fixtures.
+data/raw/*.jsonl
+data/processed/*.npz
+*.joblib
+*.task

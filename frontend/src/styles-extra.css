@@ -1,0 +1,19 @@
+.loading-screen {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  color: #737373;
+  font:
+    600 0.78rem ui-monospace,
+    SFMono-Regular,
+    Menlo,
+    monospace;
+}
+.spin {
+  animation: spin 0.8s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

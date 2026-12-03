@@ -1,0 +1,29 @@
+# Render Blueprint: New > Blueprint > pick this repo. Fill the "sync: false" values in the dashboard.
+services:
+  - type: web
+    name: signai
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health/ready
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DATABASE_URL          # Neon POOLED connection string (host contains -pooler)
+        sync: false
+      - key: MIGRATION_DATABASE_URL  # Neon DIRECT connection string (no -pooler)
+        sync: false
+      - key: COOKIE_SECURE
+        value: "true"
+      - key: COOKIE_SAMESITE
+        value: lax
+      - key: RECOGNITION_MODEL_PATH
+        value: /app/backend/models/model.joblib
+      - key: RECOGNITION_LABELS_PATH
+        value: /app/backend/models/label_map.json
+      - key: RECOGNITION_LANGUAGE
+        value: ISL
+      - key: GROQ_API_KEY          # optional
+        sync: false

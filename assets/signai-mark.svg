@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SignAI mark">
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="#fff"/>
+  <g fill="none" stroke="#111" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.2">
+    <path d="M18 24v-7h7M39 17h7v7M46 40v7h-7M25 47h-7v-7"/>
+    <path d="m24 37 5-12 6 9 5-13"/>
+  </g>
+  <g fill="#111">
+    <circle cx="24" cy="37" r="2.1"/>
+    <circle cx="29" cy="25" r="2.1"/>
+    <circle cx="35" cy="34" r="2.1"/>
+    <circle cx="40" cy="21" r="2.1"/>
+  </g>
+</svg>

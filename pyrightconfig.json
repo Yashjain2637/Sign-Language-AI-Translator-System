@@ -1,0 +1,21 @@
+{
+  "include": ["backend", "ml"],
+  "exclude": ["**/__pycache__", "frontend/node_modules", "**/.pytest_cache", "**/dist"],
+  "venvPath": ".",
+  "venv": ".venv",
+  "pythonPlatform": "Linux",
+  "pythonVersion": "3.11",
+  "extraPaths": ["backend", "ml"],
+  "executionEnvironments": [
+    {
+      "root": "backend",
+      "pythonVersion": "3.11",
+      "extraPaths": ["backend"]
+    },
+    {
+      "root": "ml",
+      "pythonVersion": "3.11",
+      "extraPaths": ["ml"]
+    }
+  ]
+}
